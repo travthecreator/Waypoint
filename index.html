@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#173b38" />
+  <meta name="description" content="Waypoint helps young travellers turn their budget, dates and travel style into a personalized trip plan." />
+  <title>Waypoint — Your trip, your way</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#172c29;--green:#1e5147;--green2:#2f6c5d;--lime:#d9e9c9;--paper:#f7f8f3;--muted:#66746e;--line:#e1e7df;--white:#fff;--sand:#f0ede4;--shadow:0 18px 55px rgba(26,56,48,.10)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans',sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}.nav{height:78px;display:flex;align-items:center;justify-content:space-between}.brand{font:800 25px Manrope,sans-serif;letter-spacing:-1.5px;color:var(--ink);text-decoration:none}.brand span{color:#77a083}.navright{display:flex;align-items:center;gap:25px;font-size:13px;font-weight:700}.navright a{color:var(--ink);text-decoration:none}.nav-cta,.primary{border:0;background:var(--green);color:white;padding:13px 19px;border-radius:9px;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px}.nav-cta{padding:10px 15px}.hero{background:linear-gradient(120deg,#153b35,#24594d 64%,#477b66);color:white;border-radius:20px;overflow:hidden;position:relative;padding:76px 7.2%;min-height:425px;display:flex;align-items:center}.hero:after{content:'↗';position:absolute;right:8%;top:4%;font:300 290px Manrope;color:#ffffff0c;transform:rotate(-15deg)}.hero-content{max-width:630px;position:relative;z-index:1}.eyebrow{font-size:11px;letter-spacing:2px;font-weight:800;color:#9fc4a7;text-transform:uppercase}.hero h1{font:800 clamp(43px,7vw,76px)/1.02 Manrope,sans-serif;letter-spacing:-4px;margin:18px 0}.hero p{font-size:16px;line-height:1.8;color:#d8e6dd;max-width:490px;margin:0 0 27px}.hero .primary{background:var(--lime);color:#173b35}.trust{display:flex;gap:20px;flex-wrap:wrap;margin-top:25px;color:#d1e1d6;font-size:11px}.trust span:before{content:'✓';color:#b9d6a8;margin-right:7px}.section{padding:78px 0}.section-head{max-width:610px;margin-bottom:30px}.section-head .eyebrow{color:#63856d}.section h2{font:800 clamp(29px,4vw,42px)/1.15 Manrope;letter-spacing:-1.8px;margin:10px 0 12px}.section-head p{color:var(--muted);line-height:1.7;margin:0}.planner-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:24px;align-items:start}.side-note{background:#eaf0e7;border-radius:16px;padding:27px;position:sticky;top:20px}.side-note h3{font:800 23px Manrope;letter-spacing:-.8px;margin:0 0 12px}.side-note p{font-size:13px;line-height:1.8;color:#52645b}.steps{display:grid;gap:18px;margin-top:25px}.step{display:flex;gap:12px;align-items:flex-start}.step-num{background:white;color:var(--green);width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:12px;flex:none}.step b{font-size:13px}.step small{display:block;color:var(--muted);font-size:12px;margin-top:4px;line-height:1.5}.form-card{background:white;border:1px solid var(--line);border-radius:16px;padding:30px;box-shadow:var(--shadow)}.form-card h3{font:800 22px Manrope;letter-spacing:-.8px;margin:0 0 5px}.form-card>p{font-size:13px;color:var(--muted);margin:0 0 25px}.fields{display:grid;grid-template-columns:1fr 1fr;gap:17px}.field.full{grid-column:1/-1}.field label{display:block;font-size:12px;font-weight:800;margin-bottom:7px}.field input,.field select,.field textarea{width:100%;border:1px solid #dce4dc;border-radius:8px;padding:12px;background:#fbfcf9;color:var(--ink);outline:none}.field input:focus,.field select:focus,.field textarea:focus{border-color:#63917a;box-shadow:0 0 0 3px #63917a1c}.field textarea{min-height:90px;resize:vertical}.hint{font-size:11px;color:var(--muted);margin-top:6px}.submit{width:100%;margin-top:22px;padding:15px}.fineprint{text-align:center;color:#7a8780;font-size:11px;margin:12px 0 0}.status{display:none;margin-top:17px;padding:14px;border-radius:9px;background:#edf3e9;color:#315944;font-size:13px;line-height:1.6}.status.error{background:#fff0ed;color:#9b3f31}.status.show{display:block}.results{display:none;margin-top:25px;background:white;border:1px solid var(--line);border-radius:16px;padding:clamp(18px,4vw,32px);box-shadow:var(--shadow)}.results.show{display:block}.results-top{display:flex;justify-content:space-between;gap:15px;align-items:center;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:17px;margin-bottom:20px}.results h3{font:800 25px Manrope;letter-spacing:-1px;margin:0}.results-actions{display:flex;gap:8px}.secondary{background:white;border:1px solid var(--line);padding:9px 12px;border-radius:8px;font-size:12px;font-weight:700;color:var(--ink)}.itinerary{line-height:1.75;font-size:14px}.itinerary h1,.itinerary h2,.itinerary h3{font-family:Manrope;letter-spacing:-.7px;color:var(--ink);margin:23px 0 9px}.itinerary h1{font-size:27px}.itinerary h2{font-size:21px}.itinerary h3{font-size:17px}.itinerary p{color:#45564e}.itinerary ul,.itinerary ol{padding-left:22px;color:#45564e}.itinerary li{margin:6px 0}.itinerary strong{color:#1c3d34}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.feature{background:white;border:1px solid var(--line);border-radius:13px;padding:23px}.feature-icon{font-size:24px}.feature b{display:block;font:800 16px Manrope;margin:12px 0 7px}.feature p{font-size:12px;line-height:1.7;color:var(--muted);margin:0}.footer{background:#173b35;color:#dce8df;padding:35px 0;margin-top:35px}.footer-inner{display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}.footer .brand{color:white}.footer small{color:#b5c8bc}.disclaimer{font-size:11px;color:#78867d;line-height:1.6;margin-top:17px}
+    @media(max-width:760px){.navright a:not(.nav-cta){display:none}.hero{padding:55px 25px;min-height:390px}.hero h1{letter-spacing:-2.5px}.planner-grid{grid-template-columns:1fr}.side-note{position:static;order:2}.form-card{padding:21px}.fields{grid-template-columns:1fr}.field.full{grid-column:auto}.section{padding:55px 0}.features{grid-template-columns:1fr}.results-top{align-items:flex-start}}
+  </style>
+</head>
+<body>
+  <header class="wrap nav">
+    <a class="brand" href="#top">↗ waypoint<span>.</span></a>
+    <nav class="navright"><a href="#how">How it works</a><a href="#planner">Trip planner</a><a class="nav-cta" href="#planner">Plan a trip&nbsp; →</a></nav>
+  </header>
+  <main id="top" class="wrap">
+    <section class="hero">
+      <div class="hero-content">
+        <div class="eyebrow">Made for the way you travel</div>
+        <h1>Less planning.<br>More exploring.</h1>
+        <p>Your next adventure shouldn't take weeks of research. Tell Waypoint what you're looking for and get a trip plan shaped around your budget, dates and kind of adventure.</p>
+        <a class="primary" href="#planner">Build my trip <span>↗</span></a>
+        <div class="trust"><span>Built around your budget</span><span>Made for curious travellers</span><span>Free to try</span></div>
+      </div>
+    </section>
+
+    <section id="planner" class="section">
+      <div class="section-head"><div class="eyebrow">Your adventure starts here</div><h2>Where do you want to go?</h2><p>Give us the basics. Our AI travel planner will turn them into a practical starting itinerary you can save, adjust and take with you.</p></div>
+      <div class="planner-grid">
+        <aside class="side-note"><div class="eyebrow">The Waypoint approach</div><h3>Good trips aren't one-size-fits-all.</h3><p>Whether you're backpacking Europe, chasing beaches in Southeast Asia or planning a long weekend somewhere new, your itinerary should make sense for your money and your travel style.</p><div class="steps" id="how">
+          <div class="step"><div class="step-num">1</div><div><b>Tell us what matters</b><small>Destination, dates, budget and the experiences you're after.</small></div></div>
+          <div class="step"><div class="step-num">2</div><div><b>Get a starting plan</b><small>Receive a day-by-day route, cost guide and practical tips.</small></div></div>
+          <div class="step"><div class="step-num">3</div><div><b>Make it yours</b><small>Use the plan as a foundation and refine the details.</small></div></div>
+        </div></aside>
+        <div>
+          <form class="form-card" id="trip-form">
+            <h3>Let's plan your trip.</h3><p>The more detail you share, the more useful your plan can be.</p>
+            <div class="fields">
+              <div class="field full"><label for="destination">Where do you want to go? *</label><input id="destination" name="destination" placeholder="e.g. Switzerland, Japan, Portugal or 'I'm open'" required maxlength="160"></div>
+              <div class="field"><label for="departure">Departure date</label><input id="departure" name="departure" type="date"></div>
+              <div class="field"><label for="duration">How long?</label><select id="duration" name="duration"><option>1–3 days</option><option>4–7 days</option><option selected>1–2 weeks</option><option>2–3 weeks</option><option>3–4 weeks</option><option>1 month or more</option><option>Flexible</option></select></div>
+              <div class="field"><label for="budget">Budget per person (CAD) *</label><select id="budget" name="budget" required><option value="$500–$1,000">$500–$1,000</option><option value="$1,000–$2,000">$1,000–$2,000</option><option value="$2,000–$3,500" selected>$2,000–$3,500</option><option value="$3,500–$5,000">$3,500–$5,000</option><option value="$5,000–$7,500">$5,000–$7,500</option><option value="$7,500+">$7,500+</option></select></div>
+              <div class="field"><label for="travellers">Who is travelling?</label><select id="travellers" name="travellers"><option>Solo</option><option selected>2 travellers</option><option>3 travellers</option><option>4 travellers</option><option>5+ travellers</option></select></div>
+              <div class="field"><label for="style">Travel style</label><select id="style" name="style"><option>Adventure & outdoors</option><option>Backpacking & budget</option><option>Beaches & relaxation</option><option>Culture, food & cities</option><option>Nightlife & social</option><option>Road trip</option><option selected>A bit of everything</option></select></div>
+              <div class="field"><label for="pace">Preferred pace</label><select id="pace" name="pace"><option>Relaxed — fewer stops</option><option selected>Balanced</option><option>Full — see as much as possible</option></select></div>
+              <div class="field full"><label for="interests">What do you want to do?</label><textarea id="interests" name="interests" maxlength="1200" placeholder="e.g. Hiking, hostels, local food, beaches, meeting people, trains instead of flights..."></textarea></div>
+              <div class="field full"><label for="constraints">Anything we should plan around?</label><textarea id="constraints" name="constraints" maxlength="800" placeholder="e.g. No car, must be back by July 20, avoid expensive resorts, dietary needs..."></textarea><div class="hint">Don't include passport numbers, payment details or other sensitive information.</div></div>
+            </div>
+            <button class="primary submit" id="submit-btn" type="submit">Generate my itinerary <span>↗</span></button>
+            <p class="fineprint">Free to try · Your plan is a starting point, not a confirmed booking</p>
+            <div class="status" id="status" role="status" aria-live="polite"></div>
+          </form>
+          <section class="results" id="results" aria-live="polite">
+            <div class="results-top"><div><div class="eyebrow">Your Waypoint travel plan</div><h3>Your next adventure.</h3></div><div class="results-actions"><button class="secondary" id="copy-btn">Copy plan</button><button class="secondary" id="print-btn">Print / PDF</button></div></div>
+            <article class="itinerary" id="itinerary"></article>
+            <p class="disclaimer">Travel information can change. Prices, transport schedules, entry requirements, opening hours and safety conditions must be independently checked before booking or travelling. AI-generated suggestions may contain errors.</p>
+          </section>
+        </div>
+      </div>
+    </section>
+    <section class="section" style="padding-top:0">
+      <div class="section-head"><div class="eyebrow">Why Waypoint</div><h2>Built for the trip you actually want.</h2><p>Less generic bucket-list advice. More useful ideas that fit your budget, your pace and your kind of travel.</p></div>
+      <div class="features">
+        <div class="feature"><div class="feature-icon">🧭</div><b>Routes that make sense</b><p>Build a logical itinerary with realistic travel days instead of bouncing around a map.</p></div>
+        <div class="feature"><div class="feature-icon">💸</div><b>Budget-first planning</b><p>Get a transparent spending guide so you can see where your money is likely to go.</p></div>
+        <div class="feature"><div class="feature-icon">🏕️</div><b>Your kind of adventure</b><p>From hostels and hikes to beach days and late nights, make the trip fit you.</p></div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="wrap footer-inner"><a class="brand" href="#top">↗ waypoint<span>.</span></a><small>Find your way. Make it memorable.</small></div><div class="wrap"><p class="disclaimer" style="color:#b5c8bc">Waypoint is an independent trip-planning tool, not a travel agency. It does not book flights, accommodation or activities.</p></div></footer>
+  <script>
+    const form=document.getElementById('trip-form');
+    const statusBox=document.getElementById('status');
+    const submitBtn=document.getElementById('submit-btn');
+    const results=document.getElementById('results');
+    const itinerary=document.getElementById('itinerary');
+    let latestPlan='';
+    form.addEventListener('submit',async(e)=>{
+      e.preventDefault();
+      const data=Object.fromEntries(new FormData(form).entries());
+      if(!data.destination.trim()){showStatus('Please enter a destination to get started.',true);return;}
+      submitBtn.disabled=true;submitBtn.textContent='Building your trip…';
+      showStatus('Waypoint is putting your itinerary together. This can take up to a minute.',false);
+      results.classList.remove('show');
+      try{
+        const response=await fetch('/api/plan',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});
+        const payload=await response.json().catch(()=>({error:'The server returned an unreadable response.'}));
+        if(!response.ok)throw new Error(payload.error||'Something went wrong. Please try again.');
+        latestPlan=payload.plan||'';
+        if(!latestPlan)throw new Error('The planner returned an empty itinerary. Please try again.');
+        itinerary.innerHTML=markdownToSafeHtml(latestPlan);
+        results.classList.add('show');results.scrollIntoView({behavior:'smooth',block:'start'});
+        showStatus('Your itinerary is ready. Review the details and verify anything time-sensitive before booking.',false);
+      }catch(err){showStatus(err.message+' If this is a new deployment, check that the AI API key has been added to your site settings.',true);}
+      finally{submitBtn.disabled=false;submitBtn.innerHTML='Generate my itinerary <span>↗</span>';}
+    });
+    function showStatus(message,error){statusBox.textContent=message;statusBox.className='status show'+(error?' error':'');}
+    function escapeHtml(s){return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+    function markdownToSafeHtml(md){
+      const lines=md.split(/\r?\n/);let html='',list=null;
+      const closeList=()=>{if(list){html+=`</${list}>`;list=null;}};
+      for(const raw of lines){const line=raw.trim();if(!line){closeList();continue;}
+        const h=line.match(/^(#{1,3})\s+(.+)$/);if(h){closeList();const n=h[1].length;html+=`<h${n}>${inline(h[2])}</h${n}>`;continue;}
+        const li=line.match(/^[-*]\s+(.+)$/);if(li){if(list!=='ul'){closeList();list='ul';html+='<ul>';}html+=`<li>${inline(li[1])}</li>`;continue;}
+        const ol=line.match(/^\d+[.)]\s+(.+)$/);if(ol){if(list!=='ol'){closeList();list='ol';html+='<ol>';}html+=`<li>${inline(ol[1])}</li>`;continue;}
+        closeList();html+=`<p>${inline(line)}</p>`;
+      }closeList();return html;
+    }
+    function inline(s){return escapeHtml(s).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/\*(.+?)\*/g,'<em>$1</em>').replace(/`(.+?)`/g,'<code>$1</code>');}
+    document.getElementById('copy-btn').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(latestPlan);document.getElementById('copy-btn').textContent='Copied!';}catch{showStatus('Copy is unavailable in this browser. You can select the itinerary text manually.',true);}});
+    document.getElementById('print-btn').addEventListener('click',()=>window.print());
+  </script>
+  <style>@media print{body{background:white}.nav,.hero,.side-note,.form-card,.features,.footer,.results-actions{display:none!important}.wrap{width:100%}.section{padding:0}.planner-grid{display:block}.results{display:block!important;box-shadow:none;border:0}.disclaimer{color:#555!important}}</style>
+</body>
+</html>
